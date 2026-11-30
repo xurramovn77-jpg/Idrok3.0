@@ -1,0 +1,16 @@
+{
+  "name": "idrok",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IDROK web application",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check lib/idrok-core.js && node --check lib/records-store.js",
+    "lint": "node --check server.js && node --check lib/idrok-core.js && node --check lib/records-store.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

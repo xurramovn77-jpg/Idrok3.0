@@ -1,0 +1,145 @@
+{
+  "idrok_registration": [
+    {
+      "id": "user-nurislom",
+      "value": {
+        "login": "Nurislom",
+        "role": "Teacher",
+        "passwordHash": "9995b6aa-bfb98ce4-6",
+        "name": "Xurramov Nurislom",
+        "bio": "IDROK platformasi asoschisi va sayt egasi.",
+        "avatar": "nx",
+        "xp": 4850,
+        "level": 10,
+        "premium": true,
+        "blocked": false,
+        "registered_at": "2026-11-30T10:10:00.036Z"
+      },
+      "created_at": "2026-11-30T10:10:00.036Z",
+      "updated_at": "2026-11-30T10:10:00.036Z"
+    },
+    {
+      "id": "user-aziza",
+      "value": {
+        "login": "aziza_dev",
+        "role": "Student",
+        "passwordHash": "9995b6aa-bfb98ce4-6",
+        "name": "Aziza Alimova",
+        "bio": "Frontend va React yo‘nalishida o‘rganaman.",
+        "avatar": "nx",
+        "xp": 1620,
+        "level": 4,
+        "premium": true,
+        "blocked": false,
+        "registered_at": "2026-11-30T10:10:00.036Z"
+      },
+      "created_at": "2026-11-30T10:10:00.036Z",
+      "updated_at": "2026-11-30T10:10:00.036Z"
+    },
+    {
+      "id": "user-dilshod",
+      "value": {
+        "login": "dilshod_py",
+        "role": "Student",
+        "passwordHash": "9995b6aa-bfb98ce4-6",
+        "name": "Dilshodbek Karimov",
+        "bio": "Python va backend dasturlash.",
+        "avatar": "nx",
+        "xp": 980,
+        "level": 2,
+        "premium": false,
+        "blocked": false,
+        "registered_at": "2026-11-30T10:10:00.036Z"
+      },
+      "created_at": "2026-11-30T10:10:00.036Z",
+      "updated_at": "2026-11-30T10:10:00.036Z"
+    }
+  ],
+  "idrok_admin_data": [
+    {
+      "id": "idrok-admin-data-v1",
+      "value": {
+        "adminMap": {
+          "user-nurislom": true
+        },
+        "hiddenCourses": [],
+        "chatBlockedAuthors": [],
+        "pinnedChatIds": [],
+        "updated_at": "2026-11-30T10:10:00.036Z"
+      },
+      "created_at": "2026-11-30T10:10:00.036Z",
+      "updated_at": "2026-11-30T10:10:00.036Z"
+    }
+  ],
+  "idrok_home_settings": [],
+  "idrok_ui_settings": [],
+  "idrok_state": [],
+  "idrok_autofill": [],
+  "idrok_backup": [],
+  "idrok_stickers": [],
+  "idrok_home_layout": [],
+  "idrok_settings": [],
+  "idrok_chat_messages": [],
+  "idrok_plan": [],
+  "idrok_notifications": [],
+  "idrok_activity": [],
+  "idrok_course_comments": [],
+  "idrok_site_settings": [
+    {
+      "id": "idrok-site-settings-v1",
+      "idempotency_key": "idrok-site-settings-v1",
+      "value": {
+        "heroLine1": "Dasturlashni o‘rgan,",
+        "heroLine2": "kelajagingni qur",
+        "heroSub": "Noldan boshlab, amaliyot bilan dasturlashni o‘rganasan.",
+        "coursesTitle": "Bugun nimani kodlaymiz?",
+        "premiumTitle": "Premium bilan tezroq o‘rgan",
+        "announcement": "",
+        "priceMonthly": "99 000 so‘m",
+        "priceYearly": "799 000 so‘m",
+        "priceQuarterly": "249 000 so‘m",
+        "perMonthly": "99 000 so‘m / oy",
+        "perYearly": "66 500 so‘m / oy",
+        "perQuarterly": "83 000 so‘m / oy",
+        "decorGlow": 1,
+        "decorStars": true,
+        "decorFog": true,
+        "decorOrbs": true,
+        "cardRadius": 18,
+        "animSpeed": 1,
+        "animFloat": true,
+        "animGlow": true,
+        "animCrown": true,
+        "animCode": true,
+        "animGold": true,
+        "stickerScale": 1,
+        "ownerName": "Xurramov Nurislom",
+        "openAdminAccess": true,
+        "courseOverrides": {},
+        "customCertificates": [],
+        "hiddenSections": {},
+        "updated_at": "2026-11-30T10:18:46.882Z"
+      },
+      "created_at": "2026-11-30T10:18:46.898Z",
+      "updated_at": "2026-11-30T10:18:46.898Z"
+    }
+  ],
+  "idrok_custom_courses": [],
+  "idrok_session": [
+    {
+      "id": "idrok-session-nurislom-1796033416980-702066",
+      "idempotency_key": "idrok-session-nurislom-1796033416980-702066",
+      "value": {
+        "login": "Nurislom",
+        "name": "Nurislom Xurramov",
+        "avatarId": "nx",
+        "session_token": "sess-1796033416920-975647457",
+        "remembered_at": "2026-11-30T10:10:16.920Z",
+        "expires_at": "2036-11-27T10:10:16.920Z"
+      },
+      "created_at": "2026-11-30T10:10:16.983Z",
+      "updated_at": "2026-11-30T10:10:16.983Z"
+    }
+  ],
+  "idrok_premium_requests": []
+}

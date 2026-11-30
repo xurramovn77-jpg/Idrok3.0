@@ -1,0 +1,803 @@
+/* IDROK Certificate Showcase & Super Admin Control Panel UI Styles */
+.idrok-cert-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.idrok-cert-shell--modal {
+  padding: 20px;
+}
+@media (max-width: 639px) {
+  .idrok-cert-shell--modal {
+    padding: 14px;
+  }
+}
+
+.idrok-cert-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.idrok-cert-account {
+  font-size: 13px;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+.idrok-cert-account b {
+  color: #ffffff;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.idrok-cert-verified-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9999px;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+  padding: 5px 12px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.idrok-cert-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+.idrok-cert-list--compact {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.idrok-cert-item {
+  width: 100%;
+  text-align: left;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.idrok-cert-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.idrok-cert-item--active {
+  background: rgba(37, 99, 235, 0.24);
+  border-color: #60a5fa;
+  box-shadow: 0 0 22px rgba(59, 130, 246, 0.28);
+}
+
+.idrok-cert-item-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.idrok-cert-item-meta {
+  min-width: 0;
+  flex: 1;
+}
+.idrok-cert-item-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.idrok-cert-item-sub {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #cbd5e1;
+  margin-top: 2px;
+}
+
+/* Luxury Certificate Card Preview */
+.idrok-cert-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  border: 2px solid rgba(252, 211, 77, 0.8);
+  background:
+    radial-gradient(circle at 50% 28%, rgba(30, 58, 138, 0.55) 0%, rgba(15, 23, 42, 0.92) 55%, #040714 100%),
+    #060a1b;
+  padding: 28px 26px 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 36px rgba(245, 158, 11, 0.2);
+}
+
+.idrok-cert-watermark {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: 340px;
+  height: 340px;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  border: 1.5px solid rgba(250, 204, 21, 0.08);
+  box-shadow: inset 0 0 0 42px rgba(96, 165, 250, 0.03);
+  pointer-events: none;
+}
+
+.idrok-cert-inner-border {
+  position: absolute;
+  inset: 10px;
+  border-radius: 15px;
+  border: 1px solid rgba(252, 211, 77, 0.38);
+  pointer-events: none;
+}
+
+.idrok-cert-corner {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  border-color: #fde68a;
+  border-style: solid;
+  border-width: 0;
+}
+.idrok-cert-corner--tl {
+  top: 10px;
+  left: 10px;
+  border-top-width: 3px;
+  border-left-width: 3px;
+  border-top-left-radius: 10px;
+}
+.idrok-cert-corner--tr {
+  top: 10px;
+  right: 10px;
+  border-top-width: 3px;
+  border-right-width: 3px;
+  border-top-right-radius: 10px;
+}
+.idrok-cert-corner--bl {
+  bottom: 10px;
+  left: 10px;
+  border-bottom-width: 3px;
+  border-left-width: 3px;
+  border-bottom-left-radius: 10px;
+}
+.idrok-cert-corner--br {
+  bottom: 10px;
+  right: 10px;
+  border-bottom-width: 3px;
+  border-right-width: 3px;
+  border-bottom-right-radius: 10px;
+}
+
+.idrok-cert-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 4px 10px;
+}
+
+.idrok-cert-academy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9999px;
+  border: 1px solid rgba(252, 211, 77, 0.65);
+  background: rgba(15, 23, 42, 0.92);
+  padding: 5px 16px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: #fde68a;
+  text-transform: uppercase;
+}
+
+.idrok-cert-heading {
+  margin-top: 12px;
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  line-height: 1.1;
+  background: linear-gradient(120deg, #fef08a 0%, #f59e0b 45%, #fde68a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.idrok-cert-subtitle {
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: #93c5fd;
+  text-transform: uppercase;
+}
+
+.idrok-cert-divider-blue {
+  width: min(260px, 70%);
+  height: 1px;
+  margin: 12px auto;
+  background: linear-gradient(90deg, transparent, rgba(96, 165, 250, 0.75), transparent);
+}
+
+.idrok-cert-divider-gold {
+  width: min(340px, 82%);
+  height: 1px;
+  margin: 10px auto 12px;
+  background: linear-gradient(90deg, transparent, rgba(252, 211, 77, 0.7), transparent);
+}
+
+.idrok-cert-lead {
+  font-size: 13px;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.idrok-cert-recipient {
+  margin-top: 8px;
+  font-size: clamp(22px, 3.4vw, 32px);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.idrok-cert-course-plaque {
+  margin: 12px auto 0;
+  max-width: 560px;
+  border-radius: 16px;
+  border: 1px solid rgba(96, 165, 250, 0.45);
+  background: rgba(15, 23, 42, 0.85);
+  padding: 12px 18px;
+}
+
+.idrok-cert-course-title {
+  font-size: clamp(16px, 2.4vw, 21px);
+  font-weight: 800;
+  color: #fde68a;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.idrok-cert-meta-line {
+  margin-top: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #93c5fd;
+}
+
+.idrok-cert-footer {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: end;
+  gap: 12px;
+  text-align: left;
+}
+
+.idrok-cert-serial-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+.idrok-cert-serial-val {
+  margin-top: 2px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffffff;
+  overflow-wrap: anywhere;
+}
+.idrok-cert-date {
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+.idrok-cert-seal {
+  width: 78px;
+  height: 78px;
+  border-radius: 9999px;
+  border: 2px solid rgba(252, 211, 77, 0.9);
+  background: radial-gradient(circle, #1e293b 0%, #090f28 100%);
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.15), 0 0 22px rgba(250, 204, 21, 0.28);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+}
+.idrok-cert-seal::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 9999px;
+  border: 1px dashed rgba(252, 211, 77, 0.55);
+}
+.idrok-cert-seal-top {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #fde68a;
+}
+.idrok-cert-seal-bot {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #6ee7b7;
+  margin-top: 2px;
+}
+
+.idrok-cert-owner-wrap {
+  text-align: right;
+  justify-self: end;
+  align-self: end;
+}
+.idrok-cert-owner-line {
+  width: 148px;
+  max-width: 100%;
+  height: 1px;
+  margin-left: auto;
+  margin-bottom: 5px;
+  background: linear-gradient(90deg, transparent, rgba(252, 211, 77, 0.65));
+}
+.idrok-cert-owner-credit {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: rgba(226, 232, 240, 0.88);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+@media (max-width: 639px) {
+  .idrok-cert-frame {
+    padding: 20px 14px 18px !important;
+  }
+  .idrok-cert-footer {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+    justify-items: center;
+    gap: 10px;
+  }
+  .idrok-cert-owner-wrap {
+    width: 100%;
+    text-align: right;
+    justify-self: end;
+    margin-top: 4px;
+  }
+}
+
+.idrok-cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.idrok-cert-btn-primary {
+  flex: 1 1 180px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #f59e0b, #facc15);
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 12px 20px;
+  box-shadow: 0 10px 28px rgba(245, 158, 11, 0.35);
+  cursor: pointer;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+.idrok-cert-btn-primary:hover {
+  filter: brightness(1.06);
+}
+.idrok-cert-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 11px 16px;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.idrok-cert-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+.idrok-cert-btn-explore {
+  width: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+/* Super Admin Control Panel */
+.idrok-cp-backdrop {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  z-index: 85;
+  background: rgba(2, 6, 23, 0.72);
+  backdrop-filter: blur(12px);
+  padding: max(12px, var(--safe-area-inset-top, 0px)) 12px 24px;
+}
+.idrok-cp-center {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.idrok-cp-panel {
+  width: 100%;
+  max-width: 980px;
+  overflow: hidden;
+}
+.idrok-cp-header {
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.idrok-cp-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.idrok-cp-pill-white {
+  background: #ffffff;
+  color: #0f172a;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.idrok-cp-pill-gold {
+  background: #fcd34d;
+  color: #0f172a;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.idrok-cp-title {
+  margin-top: 10px;
+  font-size: clamp(20px, 2.5vw, 25px);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+}
+.idrok-cp-sub {
+  margin-top: 4px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+.idrok-cp-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f172a;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.idrok-cp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 18px 0;
+}
+.idrok-cp-tab {
+  padding: 8px 14px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  transition: background-color 140ms ease;
+}
+.idrok-cp-tab:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.idrok-cp-tab--active {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  border-color: transparent;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+
+.idrok-cp-notice {
+  margin: 12px 18px 0;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #d1fae5;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.idrok-cp-body {
+  padding: 16px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 70dvh;
+  overflow-y: auto;
+}
+
+.idrok-cp-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 639px) {
+  .idrok-cp-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.idrok-cp-stat-card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 12px 10px;
+  text-align: center;
+}
+.idrok-cp-stat-val {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ffffff;
+}
+.idrok-cp-stat-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #cbd5e1;
+  margin-top: 2px;
+}
+
+.idrok-cp-card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.idrok-cp-card--active {
+  background: rgba(37, 99, 235, 0.18);
+  border-color: rgba(96, 165, 250, 0.65);
+}
+
+.idrok-cp-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.idrok-cp-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.idrok-cp-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 767px) {
+  .idrok-cp-grid-3,
+  .idrok-cp-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .idrok-cp-grid-2,
+  .idrok-cp-grid-3,
+  .idrok-cp-grid-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.idrok-cp-section-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+}
+.idrok-cp-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 5px;
+}
+
+.idrok-cp-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.idrok-cp-row-between {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.idrok-cp-user-btn {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.idrok-cp-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.idrok-cp-user-info {
+  min-width: 0;
+  flex: 1;
+}
+.idrok-cp-user-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  overflow-wrap: anywhere;
+}
+.idrok-cp-user-meta {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #cbd5e1;
+  overflow-wrap: anywhere;
+}
+.idrok-cp-manage-pill {
+  padding: 5px 10px;
+  border-radius: 9999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e2e8f0;
+  flex-shrink: 0;
+}
+
+.idrok-cp-subpanel {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.idrok-cp-editbox {
+  border-radius: 12px;
+  background: rgba(2, 6, 23, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.idrok-cp-toggle-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 11px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+}
+.idrok-cp-toggle-card--gold {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(251, 191, 36, 0.45);
+  color: #fef3c7;
+}
+
+.idrok-cp-btn {
+  padding: 7px 13px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: filter 120ms ease, background-color 120ms ease;
+}
+.idrok-cp-btn:hover {
+  filter: brightness(1.08);
+}
+.idrok-cp-btn--white {
+  background: #ffffff;
+  color: #0f172a;
+}
+.idrok-cp-btn--gold {
+  background: #fcd34d;
+  color: #0f172a;
+}
+.idrok-cp-btn--violet {
+  background: #c4b5fd;
+  color: #0f172a;
+}
+.idrok-cp-btn--sky {
+  background: rgba(56, 189, 248, 0.22);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: #e0f2fe;
+}
+.idrok-cp-btn--emerald {
+  background: linear-gradient(90deg, #10b981, #059669);
+  color: #ffffff;
+}
+.idrok-cp-btn--amber-soft {
+  background: rgba(252, 211, 77, 0.18);
+  border: 1px solid rgba(252, 211, 77, 0.45);
+  color: #fef3c7;
+}
+.idrok-cp-btn--ghost {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+.idrok-cp-btn--danger {
+  background: rgba(244, 63, 94, 0.24);
+  border: 1px solid rgba(251, 113, 133, 0.48);
+  color: #ffe4e6;
+}
